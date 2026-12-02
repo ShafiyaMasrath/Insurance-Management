@@ -1,0 +1,9 @@
+Insurance Management System
+Release Version: 2.0
+
+New Features:
+- Vehicle insurance claim management
+- Premium calculation
+- Claim verification
+- Manager claim approval
+- Insurance coverage conflict resolution
